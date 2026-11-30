@@ -48,7 +48,7 @@ body {
 }
 
 h1, h2, h3, h4 {
-font-family: 'Segoe UI', system-ui, sans-serif;  line-height: 1.2;
+font-family: 'DM Sans', sans-serif; line-height: 1.2;
 }
 
 a { text-decoration: none; color: inherit; }
@@ -516,6 +516,7 @@ font-family: 'Segoe UI', system-ui, sans-serif;  flex-shrink: 0;
   padding: 2rem 1rem;
   position: relative;
   background: var(--earth);
+  margin-bottom: 2rem;
 }
 
 .profile-grid {
@@ -536,12 +537,12 @@ font-family: 'Segoe UI', system-ui, sans-serif;  flex-shrink: 0;
   color: var(--earth);
   margin-bottom: 1rem;
   padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--border);
+  /* border-bottom: 1px solid var(--border); */
   font-family: 'DM Sans', sans-serif;
   font-weight: 600;
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
   letter-spacing: 0.5px;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
 }
 
 .services-list { display: flex; flex-direction: column; gap: 0.75rem; }
@@ -634,7 +635,7 @@ font-family: 'Segoe UI', system-ui, sans-serif;  flex-shrink: 0;
 .contact-btn-phone { background: var(--earth); color: white; }
 .contact-btn-phone:hover { background: #030f07; transform: translateY(-1px); }
 
-.contact-btn-email { background: var(--cream); color: var(--earth); border: 1.5px solid var(--border); }
+.contact-btn-email {  color: var(--earth); border: 1.5px solid var(--clay); }
 .contact-btn-email:hover { border-color: var(--clay); background: white; }
 
 .contact-divider { border: none; border-top: 1px solid var(--border); margin: 1rem 0; }
@@ -646,6 +647,7 @@ font-family: 'Segoe UI', system-ui, sans-serif;  flex-shrink: 0;
   font-size: 0.85rem;
   color: var(--earth-light);
   margin-bottom: 0.6rem;
+  
 }
 
 .contact-info-item strong { display: block; color: var(--charcoal); font-size: 0.78rem; }
@@ -681,14 +683,14 @@ font-family: 'Segoe UI', system-ui, sans-serif;  flex-shrink: 0;
   align-items: center;
   gap: 1.5rem;
   padding: 1.25rem;
-  background: var(--cream);
+  /* background: var(--cream); */
   border-radius: var(--radius);
-  border: 1px solid var(--border);
+  border: 1px solid var(--clay);
   margin-bottom: 1rem;
 }
 
-.rating-big { font-size: 2.5rem; font-weight: 700; font-family: 'Playfair Display', serif; color: var(--earth); }
-.rating-stars-big { font-size: 1.2rem; color: #E8A838; }
+.rating-big { font-size: 2.5rem; font-weight: 700; font-family: 'Segoe UI', system-ui, sans-serif; color: var(--earth); }
+.rating-stars-big { font-size: 1.2rem; color: vara(--earth); }
 .rating-total { font-size: 0.8rem; color: var(--mid-brown); }
 
 /* ── FORMS / AUTH ── */

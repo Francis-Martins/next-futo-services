@@ -148,7 +148,7 @@ export default function ProfileClient({ id }: { id: string }) {
               <div
                 style={{
                   display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-                  marginBottom: '1rem', paddingBottom: '0.75rem', borderBottom: '1px solid var(--border)',
+                  marginBottom: '1rem', paddingBottom: '0.75rem',
                 }}
               >
                 <h3 style={{ margin: 0, border: 'none', padding: 0 }}>Client Reviews</h3>
@@ -184,7 +184,7 @@ export default function ProfileClient({ id }: { id: string }) {
                     </div>
                   ))
                 ) : (
-                  <p style={{ color: 'var(--mid-brown)', fontSize: '0.875rem' }}>No reviews yet. Be the first!</p>
+                  <p style={{ color: 'var(--mid-brown)', fontSize: '0.875rem' }}>No reviews yet.</p>
                 )}
               </div>
             </div>
