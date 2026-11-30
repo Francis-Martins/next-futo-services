@@ -103,7 +103,7 @@
     }
     .left-tag-dot { width: 5px; height: 5px; border-radius: 50%; background: #5D8AA8; }
 
-    .left-h { font-size: 28px; font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: px; margin-bottom: 14px; }
+    .left-h { font-size: 28px; font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
     .left-h em { color: #faf9f8; font-style: normal; }
     .left-sub { font-size: 12.5px; color: rgba(255,255,255,0.45); line-height: 1.7; margin-bottom: 32px; }
 
@@ -285,8 +285,8 @@
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     @media (max-width: 700px) {
-      body { padding: 0; }
-      .auth-page { grid-template-columns: 1fr; grid-template-rows: auto; height: auto; border-radius: 0; min-height: 100vh; }
+      body { padding: 0; display: block; }
+      .auth-page { grid-template-columns: 1fr; grid-template-rows: auto; height: auto; border-radius: 0; min-height: 100vh; max-height: none; overflow: visible;}
       .auth-left { display: none; }
-      .auth-right { padding: 32px 24px; justify-content: flex-start; padding-top: 48px; }
+      .auth-right { padding: 32px 24px; justify-content: flex-start; padding-top: 48px; overflow: visible; }
     }

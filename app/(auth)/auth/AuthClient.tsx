@@ -237,7 +237,7 @@ export default function AuthClient({ initialMode, initialRole }: { initialMode: 
                 <div>
                   <div className="form-group">
                     <label>Business / Provider Name</label>
-                    <input type="text" value={prov.businessName} onChange={setP('businessName')} placeholder="e.g. Bright Sparks Electrical" />
+                    <input type="text" value={prov.businessName} onChange={setP('businessName')}  />
                   </div>
                   <div className="form-row">
                     <div className="form-group">
