@@ -101,7 +101,7 @@ export default function ProfileClient({ id }: { id: string }) {
         </div>
       </div>
 
-      <div className="profile-body" style={{ paddingBottom: '3rem' }}>
+      <div className="profile-body" >
         <div className="profile-grid">
           <div className="profile-main">
             <div className="profile-card">

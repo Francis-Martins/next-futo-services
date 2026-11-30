@@ -48,8 +48,7 @@ body {
 }
 
 h1, h2, h3, h4 {
-  font-family: 'Playfair Display', serif;
-  line-height: 1.2;
+font-family: 'Segoe UI', system-ui, sans-serif;  line-height: 1.2;
 }
 
 a { text-decoration: none; color: inherit; }
@@ -72,8 +71,7 @@ img { max-width: 100%; display: block; }
 }
 
 .nav-logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.5rem;
+font-family: 'Segoe UI', system-ui, sans-serif;  font-size: 1.5rem;
   font-weight: 700;
   color: var(--clay);
   letter-spacing: -0.5px;
@@ -227,7 +225,7 @@ img { max-width: 100%; display: block; }
 }
 
 .hero-stat { color: rgba(255,255,255,0.85); }
-.hero-stat strong { display: block; font-size: 1.5rem; color: white; font-family: 'Playfair Display', serif; }
+.hero-stat strong { display: block; font-size: 1.5rem; color: white; font-family: 'Segoe UI', system-ui, sans-serif; }
 .hero-stat span { font-size: 0.8rem; letter-spacing: 0.5px; }
 
 /* ── SECTIONS ── */
@@ -349,8 +347,7 @@ img { max-width: 100%; display: block; }
   font-size: 1.1rem;
   font-weight: 700;
   color: var(--clay);
-  font-family: 'Playfair Display', serif;
-  flex-shrink: 0;
+font-family: 'Segoe UI', system-ui, sans-serif;  flex-shrink: 0;
 }
 
 .card-info h3 {
@@ -491,8 +488,7 @@ img { max-width: 100%; display: block; }
   font-size: 2.5rem;
   font-weight: 700;
   color: var(--clay);
-  font-family: 'Playfair Display', serif;
-  flex-shrink: 0;
+font-family: 'Segoe UI', system-ui, sans-serif;  flex-shrink: 0;
 }
 
 .profile-meta h1 { color: white; font-size: 1.8rem; margin-bottom: 0.25rem; }
@@ -517,8 +513,9 @@ img { max-width: 100%; display: block; }
 .profile-body {
   max-width: 900px;
   margin: -2.5rem auto 0;
-  padding: 0 1rem;
+  padding: 2rem 1rem;
   position: relative;
+  background: var(--earth);
 }
 
 .profile-grid {
