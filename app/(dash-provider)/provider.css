@@ -80,9 +80,9 @@
     }
     .sidebar-link:hover:not(.active) { color: rgba(255,255,255,0.8); background: rgba(255,255,255,0.04); }
     .sidebar-link.active { background: rgba(93,138,168,0.15); color: #fff; border-left-color: var(--blue-accent); }
-    .ndot { width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,0.18); flex-shrink: 0; }
+    /* .ndot { width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,0.18); flex-shrink: 0; }
     .ndot-b { background: var(--blue-accent); }
-    .ndot-g { background: var(--gold); }
+    .ndot-g { background: var(--gold); } */
     .sidebar-spacer { flex: 1; }
     .sidebar-logout {
       display: flex; align-items: center; gap: 9px; padding: 10px 15px;
@@ -102,18 +102,22 @@
     .stat-accent { width: 24px; height: 3px; border-radius: 2px; background: var(--blue-accent); margin-bottom: 10px; }
     .stat-accent.gold { background: var(--gold); }
     .stat-value { font-size: 22px; font-weight: 800; color: var(--text); letter-spacing: -0.5px; }
-    .stat-value.empty { color: #CBD5E1; }
+    .stat-value.empty { color: var(--text); }
     .stat-label { font-size: 10px; color: var(--muted); margin-top: 3px; text-transform: uppercase; letter-spacing: 0.06em; }
 
     /* Dashboard grid */
-    .dash-grid { display: flex; gap: 16px; align-items: flex-start; }
+    .dash-grid { display: block; gap: 16px; align-items: flex-start; }
     .left-col { flex: 1; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-    .right-col { width: 230px; flex-shrink: 0; display: flex; flex-direction: column; gap: 14px; }
+    .right-col { width: 230px;  display: block; width: 100%; }
 
     /* Cards */
     .card {
       background: #fff; border-radius: var(--radius-lg);
       border: 1px solid var(--border); padding: 16px;
+      
+    }
+    .QuickAction{
+      display: none;
     }
     .card-title {
       font-size: 10px; font-weight: 700; color: var(--text);
@@ -290,4 +294,5 @@
       .stats-row { grid-template-columns: repeat(2, 1fr); }
       .dash-grid { flex-direction: column; }
       .right-col { width: 100%; }
+      .QuickAction{display: block;}
     }

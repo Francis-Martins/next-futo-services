@@ -226,7 +226,7 @@ export default function ProviderDashboard() {
         <Link href="/search" className="nav-browse">Browse</Link>
         <div className="nav-r">
           <Link href={profileHref}><button className="btn-ghost">View My Profile</button></Link>
-          <button className="btn-dark" onClick={logout}>Log Out</button>
+          {/* <button className="btn-dark" onClick={logout}>Log Out</button> */}
         </div>
       </nav>
 
@@ -240,18 +240,18 @@ export default function ProviderDashboard() {
             </div>
           </div>
 
-          <div className="nsec">Dashboard</div>
+          {/* <div className="nsec">Dashboard</div> */}
           {link('overview', 'Overview', ' ndot-b')}
           {link('profile', 'My Profile', ' ndot-g')}
           {link('services', 'My Services', ' ndot-b')}
           {link('gallery', 'Gallery', ' ndot-b')}
           {link('reviews', 'Reviews', ' ndot-g')}
 
-          <div style={{ marginTop: 12 }}><div className="nsec">Account</div></div>
+          {/* <div style={{ marginTop: 12 }}><div className="nsec">Account</div></div> */}
           {link('settings', 'Settings', '')}
 
           <div className="sidebar-spacer" />
-          <div className="sidebar-logout" onClick={logout}><div className="ndot" /> Log out</div>
+          <div className="sidebar-logout" onClick={logout}> Log out</div>
         </aside>
 
         <main className="dashboard-main">
@@ -260,18 +260,48 @@ export default function ProviderDashboard() {
             <div>
               <div className="dashboard-header">
                 <h1>{greeting}, {user.first_name || 'there'}</h1>
-                <p>Here&apos;s how your profile is performing</p>
+                {/* <p>Here&apos;s how your profile is performing</p> */}
               </div>
 
               <div className="stats-row">
-                <div className="stat-card"><div className="stat-accent" /><div className="stat-value">{profile?.profile_views ?? '—'}</div><div className="stat-label">Profile Views</div></div>
-                <div className="stat-card"><div className="stat-accent" /><div className="stat-value">{profile?.whatsapp_contacts ?? '—'}</div><div className="stat-label">WhatsApp Contacts</div></div>
-                <div className="stat-card"><div className="stat-accent gold" /><div className={`stat-value${avg ? '' : ' empty'}`}>{avg ? avg.toFixed(1) : '—'}</div><div className="stat-label">Average Rating</div></div>
-                <div className="stat-card"><div className="stat-accent gold" /><div className="stat-value">{loaded ? reviewCount : '—'}</div><div className="stat-label">Total Reviews</div></div>
+                <div className="stat-card"><div className="stat-value">{profile?.profile_views ?? 0}</div><div className="stat-label">Profile Views</div></div>
+                <div className="stat-card"><div className="stat-value">{profile?.whatsapp_contacts ?? 0}</div><div className="stat-label">WhatsApp Contacts</div></div>
+                <div className="stat-card"><div className="gold" /><div className={`stat-value${avg ? '' : ' empty'}`}>{avg ? avg.toFixed(1) : '0'}</div><div className="stat-label">Average Rating</div></div>
+                <div className="stat-card"><div className="gold" /><div className="stat-value">{loaded ? reviewCount : '—'}</div><div className="stat-label">Total Reviews</div></div>
               </div>
 
               <div className="dash-grid">
-                <div className="left-col">
+                <div className="right-col">
+                  
+
+                  <div className="card ">
+                    <div className="card-title">
+                      <span>Recent Reviews</span>
+                      <span className="card-title-link" onClick={() => setTab('reviews')}>View all</span>
+                    </div>
+                    {reviews.length === 0 ? (
+                      <div className="recent-empty">No reviews yet — complete your profile to attract more clients</div>
+                    ) : (
+                      reviews.slice(0, 2).map((r) => reviewItem(r, false))
+                    )}
+                  </div>
+                </div>
+
+                <div className="right-col">
+                  <div className="card QuickAction">
+                    <div className="card-title"><span>Quick Actions</span></div>
+                    <button className="qa-btn qa-primary" onClick={() => { setTab('services'); setShowAdd(true); }}>
+                      <div className="qa-dot qa-dot-w" />+ Add New Service
+                    </button>
+                    <button className="qa-btn qa-secondary" onClick={() => setTab('gallery')}>
+                      <div className="qa-dot qa-dot-b" />Upload Photos
+                    </button>
+                    <Link href={profileHref}>
+                      <button className="qa-btn qa-ghost" style={{ width: '100%' }}>
+                        <div className="qa-dot qa-dot-b" />Preview Profile
+                      </button>
+                    </Link>
+                  </div>
                   <div className="card">
                     <div className="card-title">
                       <span>Profile Completeness</span>
@@ -290,41 +320,12 @@ export default function ProviderDashboard() {
                     </div>
                   </div>
 
-                  <div className="card">
-                    <div className="card-title">
-                      <span>Recent Reviews</span>
-                      <span className="card-title-link" onClick={() => setTab('reviews')}>View all</span>
-                    </div>
-                    {reviews.length === 0 ? (
-                      <div className="recent-empty">No reviews yet — complete your profile to attract more clients</div>
-                    ) : (
-                      reviews.slice(0, 2).map((r) => reviewItem(r, false))
-                    )}
-                  </div>
-                </div>
-
-                <div className="right-col">
-                  <div className="card">
-                    <div className="card-title"><span>Quick Actions</span></div>
-                    <button className="qa-btn qa-primary" onClick={() => { setTab('services'); setShowAdd(true); }}>
-                      <div className="qa-dot qa-dot-w" />+ Add New Service
-                    </button>
-                    <button className="qa-btn qa-secondary" onClick={() => setTab('gallery')}>
-                      <div className="qa-dot qa-dot-b" />Upload Photos
-                    </button>
-                    <Link href={profileHref}>
-                      <button className="qa-btn qa-ghost" style={{ width: '100%' }}>
-                        <div className="qa-dot qa-dot-b" />Preview Profile
-                      </button>
-                    </Link>
-                  </div>
-
-                  <div className="card">
+                  {/* <div className="card">
                     <div className="card-title"><span>Growth Tips</span></div>
                     <div className="tip-item"><div className="tip-dot" />Providers with gallery photos get <strong style={{ color: 'var(--text)' }}>3x more views</strong></div>
                     <div className="tip-item"><div className="tip-dot" />Responding quickly leads to better ratings</div>
                     <div className="tip-item"><div className="tip-dot" />Complete your profile for higher search ranking</div>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>
