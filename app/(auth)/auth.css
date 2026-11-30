@@ -46,7 +46,7 @@
       justify-content: space-between;
       position: relative;
       overflow: hidden;
-      max-height: 85vh;
+      
     }
   
     .auth-left::before {
