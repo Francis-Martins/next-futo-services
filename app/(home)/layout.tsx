@@ -18,7 +18,7 @@ export default function HomeLayout({ children }: { children: React.ReactNode }) 
             <a href="#">About</a>
           </div>
           <div className="nav-actions">
-            <Link href="/auth?mode=register"><button className="btn-nav">Get Started</button></Link>
+            <Link href="/auth?mode=register"><button className="btn-nav">Connect</button></Link>
           </div>
         </nav>
 

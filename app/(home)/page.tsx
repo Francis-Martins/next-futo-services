@@ -17,7 +17,7 @@ export default function HomePage() {
           </div> */}
           <h1 className="hero-h1">Find skilled help,<br /><em>fast.</em></h1>
           <p className="hero-sub">
-            Meet rated student &amp; collegues with cleaning, tutoring, design, food, electrical and more service to render.
+            Meet rated students &amp; collegues with cleaning, tutoring, design, food, electrical and more services to render.
           </p>
           <HeroSearch />
         </div>

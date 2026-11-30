@@ -122,11 +122,11 @@ export default function AuthClient({ initialMode, initialRole }: { initialMode: 
           </div>
 
           <div className="left-body">
-            <div className="left-tag"><div className="left-tag-dot" /> FUTO &amp; Owerri</div>
+            {/* <div className="left-tag"><div className="left-tag-dot" /> FUTO &amp; Owerri</div> */}
             <div className="left-h">Skills meet<br />opportunity,<br /><em>on campus.</em></div>
-            <div className="left-sub">
+            {/* <div className="left-sub">
               Connect with verified students and local professionals — fast, trusted, affordable.
-            </div>
+            </div> */}
 
             <div className="features">
               <div className="feature">
@@ -166,7 +166,7 @@ export default function AuthClient({ initialMode, initialRole }: { initialMode: 
             <form onSubmit={handleLogin}>
               <div className="form-head">
                 <div className="form-title">Welcome back</div>
-                <div className="form-sub">Log in to your FUTO Services account</div>
+                {/* <div className="form-sub">Log in to your FUTO Services account</div> */}
               </div>
 
               <div className="form-group">
@@ -197,7 +197,7 @@ export default function AuthClient({ initialMode, initialRole }: { initialMode: 
             <form onSubmit={handleRegister}>
               <div className="form-head">
                 <div className="form-title">Create your account</div>
-                <div className="form-sub">Join FUTO Services — it&apos;s free!</div>
+                {/* <div className="form-sub">Join FUTO Services — it&apos;s free!</div> */}
               </div>
 
               <div className="role-tabs">
@@ -214,20 +214,20 @@ export default function AuthClient({ initialMode, initialRole }: { initialMode: 
                   <div className="form-row">
                     <div className="form-group">
                       <label>First Name</label>
-                      <input type="text" value={client.first} onChange={setC('first')} placeholder="Chidi" />
+                      <input type="text" value={client.first} onChange={setC('first')}  />
                     </div>
                     <div className="form-group">
                       <label>Last Name</label>
-                      <input type="text" value={client.last} onChange={setC('last')} placeholder="Okonkwo" />
+                      <input type="text" value={client.last} onChange={setC('last')}  />
                     </div>
                   </div>
                   <div className="form-group">
                     <label>Email Address</label>
-                    <input type="email" value={client.email} onChange={setC('email')} placeholder="yourname@gmail.com" />
+                    <input type="email" value={client.email} onChange={setC('email')}  />
                   </div>
                   <div className="form-group">
                     <label>Password</label>
-                    <input type="password" value={client.password} onChange={setC('password')} placeholder="Create a secure password" />
+                    <input type="password" value={client.password} onChange={setC('password')}  />
                   </div>
                   <div className="provider-note">
                     As a client you can browse services, contact providers, and leave verified reviews.
@@ -242,7 +242,7 @@ export default function AuthClient({ initialMode, initialRole }: { initialMode: 
                   <div className="form-row">
                     <div className="form-group">
                       <label>Your Full Name</label>
-                      <input type="text" value={prov.fullName} onChange={setP('fullName')} placeholder="Emeka Obi" />
+                      <input type="text" value={prov.fullName} onChange={setP('fullName')}  />
                     </div>
                     <div className="form-group">
                       <label>Service Category</label>
@@ -255,16 +255,16 @@ export default function AuthClient({ initialMode, initialRole }: { initialMode: 
                   <div className="form-row">
                     <div className="form-group">
                       <label>WhatsApp Number</label>
-                      <input type="tel" value={prov.whatsapp} onChange={setP('whatsapp')} placeholder="+234 801 234 5678" />
+                      <input type="tel" value={prov.whatsapp} onChange={setP('whatsapp')}  />
                     </div>
                     <div className="form-group">
                       <label>Phone Number</label>
-                      <input type="tel" value={prov.phone} onChange={setP('phone')} placeholder="+234 801 234 5678" />
+                      <input type="tel" value={prov.phone} onChange={setP('phone')}  />
                     </div>
                   </div>
                   <div className="form-group">
                     <label>Email Address</label>
-                    <input type="email" value={prov.email} onChange={setP('email')} placeholder="business@gmail.com" />
+                    <input type="email" value={prov.email} onChange={setP('email')}  />
                   </div>
                   <div className="form-group">
                     <label>Service Area</label>
@@ -280,7 +280,7 @@ export default function AuthClient({ initialMode, initialRole }: { initialMode: 
                   </div>
                   <div className="form-group">
                     <label>Password</label>
-                    <input type="password" value={prov.password} onChange={setP('password')} placeholder="Create a secure password" />
+                    <input type="password" value={prov.password} onChange={setP('password')} />
                   </div>
                   <div className="provider-note">
                     As a provider you can create your full profile, list all your services, upload photos, and receive client enquiries.
