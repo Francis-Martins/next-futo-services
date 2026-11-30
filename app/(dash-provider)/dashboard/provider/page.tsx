@@ -236,7 +236,7 @@ export default function ProviderDashboard() {
             <div className="sidebar-avatar">{getInitials(businessName)}</div>
             <div>
               <div className="sidebar-name">{businessName}</div>
-              <div className="sidebar-role">Provider account</div>
+              {/* <div className="sidebar-role">Provider account</div> */}
             </div>
           </div>
 

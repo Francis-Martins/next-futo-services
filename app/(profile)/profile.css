@@ -6,7 +6,7 @@
   --warm-white: #F8FAFB;    /* Crisp clean white — keep */
 
   /* Primary Accents */
-  --clay: #5D8AA8;          /* Airforce blue — keep */
+  --clay: #0c0c1a;          /* Airforce blue — keep */
   --clay-dark: #3E6E8E;     /* Denim shadow (from image) */
   --clay-light: #A8BFCC;    /* Glass wall reflection */
 
@@ -465,7 +465,7 @@ img { max-width: 100%; display: block; }
 
 /* ── PROFILE PAGE ── */
 .profile-hero {
-  background: linear-gradient(135deg, #020e05, #061F10);
+  background: var(--earth);
   padding: 3rem 2rem 5rem;
   margin-bottom:100px;
 }
@@ -631,7 +631,7 @@ img { max-width: 100%; display: block; }
   width: 100%;
 }
 
-.contact-btn-whatsapp { background: #25D366; color: white; }
+.contact-btn-whatsapp { background: var(--earth); color: white; }
 .contact-btn-whatsapp:hover { background: #1ebe5d; transform: translateY(-1px); }
 
 .contact-btn-phone { background: var(--earth); color: white; }

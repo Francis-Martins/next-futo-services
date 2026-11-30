@@ -14,7 +14,7 @@ export default function ProfileLayout({ children }: { children: React.ReactNode 
           </div>
           <div className="nav-cta">
             <Link href="/auth" className="btn btn-outline">Log In</Link>
-            <Link href="/auth?mode=register" className="btn btn-primary">Join Free</Link>
+            {/* <Link href="/auth?mode=register" className="btn btn-primary">Join Free</Link> */}
           </div>
         </nav>
         {children}
